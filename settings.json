@@ -1,0 +1,85 @@
+{
+  // ===== EDITOR UX =====
+  "editor.suggestSelection": "first",
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true,
+  },
+  "editor.tabCompletion": "on",
+  "editor.inlineSuggest.enabled": true,
+  "window.autoDetectColorScheme": true,
+  // ===== HINTS (JetBrains-like) =====
+  "editor.inlayHints.enabled": "on",
+  "editor.parameterHints.enabled": true,
+  "js/ts.inlayHints.parameterNames.enabled": "all",
+  "js/ts.inlayHints.variableTypes.enabled": true,
+  "js/ts.inlayHints.propertyDeclarationTypes.enabled": true,
+  "workbench.preferredDarkColorTheme": "Vesper",
+  // ===== PYTHON HINTS =====
+  "python.analysis.inlayHints.variableTypes": true,
+  "python.analysis.inlayHints.functionReturnTypes": true,
+  "python.analysis.inlayHints.callArgumentNames": "all",
+  "python.analysis.typeCheckingMode": "strict",
+  // ===== C# HINTS =====
+  "csharp.inlayHints.enableInlayHintsForImplicitObjectCreation": true,
+  "csharp.inlayHints.enableInlayHintsForImplicitVariableTypes": true,
+  "csharp.inlayHints.enableInlayHintsForLambdaParameterTypes": true,
+  "csharp.inlayHints.enableInlayHintsForTypes": true,
+  "csharp.inlayHints.enableInlayHintsForParameters": true,
+  "dotnet.completion.showCompletionItemsFromUnimportedNamespaces": true,
+  "omnisharp.enableRoslynAnalyzers": true,
+  "omnisharp.enableEditorConfigSupport": true,
+  // ===== FORMATTING =====
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit",
+  },
+  // ===== NAVIGATION =====
+  "editor.gotoLocation.multipleDefinitions": "goto",
+  "editor.gotoLocation.multipleReferences": "goto",
+  "editor.gotoLocation.multipleImplementations": "goto",
+  // ===== UI / LOOK =====
+  "editor.minimap.enabled": false,
+  "workbench.tree.indent": 16,
+  "editor.guides.bracketPairs": true,
+  "editor.bracketPairColorization.enabled": true,
+  // ===== CODE CLEANLINESS =====
+  "editor.renderWhitespace": "boundary",
+  "editor.rulers": [80, 120],
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  // ===== TERMINAL =====
+  "terminal.integrated.fontFamily": "'JetBrains Mono'",
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  // ===== EXPLORER =====
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "workbench.iconTheme": "symbols",
+  "explorer.sortOrder": "type",
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+  "editor.fontSize": 16,
+  "editor.cursorSmoothCaretAnimation": "on",
+  "workbench.activityBar.location": "top",
+  "workbench.sideBar.location": "right",
+  "extensions.supportAgentsWindow": {
+    "myextension.id": true,
+  },
+  "workbench.colorCustomizations": {
+    "editorInlayHint.foreground": "#D4D4D4",
+    "editorInlayHint.background": "#2A2D37",
+    "editorInlayHint.typeForeground": "#4FC1FF",
+    "editorInlayHint.typeBackground": "#1E2A35",
+    "editorInlayHint.parameterForeground": "#D19A66",
+    "editorInlayHint.parameterBackground": "#3A2A1E",
+  },
+  "editor.inlayHints.fontSize": 13,
+  "editor.inlayHints.padding": true,
+  "editor.inlayHints.": "inline",
+  "workbench.preferredLightColorTheme": "merko's green theme",
+  "editor.codeLens": true,
+  "js/ts.referencesCodeLens.enabled": true,
+}
+
