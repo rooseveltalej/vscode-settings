@@ -74,6 +74,7 @@
     "editorInlayHint.typeBackground": "#1E2A35",
     "editorInlayHint.parameterForeground": "#D19A66",
     "editorInlayHint.parameterBackground": "#3A2A1E",
+ 
   },
   "editor.inlayHints.fontSize": 13,
   "editor.inlayHints.padding": true,
